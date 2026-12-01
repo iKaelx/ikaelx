@@ -2,7 +2,7 @@
 
 <img src="header.svg" alt="Aissa Dahmani — AI Engineer, Writer, Chess Player" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/aissa-dahmani-the-genius/"><img src="https://img.shields.io/badge/LinkedIn-connect-0d0d14?style=for-the-badge&logo=linkedin&logoColor=f5b942" alt="LinkedIn"/></a>
 <a href="https://instagram.com/techwithaissa"><img src="https://img.shields.io/badge/Instagram-@techwithaissa-0d0d14?style=for-the-badge&logo=instagram&logoColor=f5b942" alt="Instagram"/></a>
