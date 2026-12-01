@@ -165,7 +165,7 @@ def build(data):
     if langs:
         top = sorted(langs.items(), key=lambda kv: -kv[1][0])
         tot = sum(v[0] for _, v in top) or 1
-        shown, rest = top[:6], sum(v[0] for _, v in top[6:])
+        shown, rest = top[:5], sum(v[0] for _, v in top[5:])
         items = [(n, v[0], v[1]) for n, v in shown] + ([('Other', rest, MUTE)] if rest else [])
         bar = [f'<g clip-path="url(#barclip)">']
         x = float(PAD)
@@ -198,4 +198,3 @@ if __name__ == '__main__':
     open(OUT, 'w', encoding='utf-8').write(build(data))
     print('wrote', OUT)
 
-# first run triggered by push
