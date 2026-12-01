@@ -197,3 +197,5 @@ if __name__ == '__main__':
         data = fetch(user, token)
     open(OUT, 'w', encoding='utf-8').write(build(data))
     print('wrote', OUT)
+
+# first run triggered by push
