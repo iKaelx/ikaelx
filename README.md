@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aissa Dahmani — AI Engineer, Writer, Chess Player" width="100%"/>
+<img src="header.svg" alt="Aissa Dahmani — AI Engineer, Writer, Chess Player" width="100%"/>
 
 <br/>
 
@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<img src="assets/terminal.svg" alt="terminal intro" width="86%"/>
+<img src="terminal.svg" alt="terminal intro" width="86%"/>
 
 </div>
 
@@ -18,7 +18,7 @@
 ## Stack
 
 <div align="center">
-<img src="assets/stack.svg" alt="Tech stack" width="100%"/>
+<img src="stack.svg" alt="Tech stack" width="100%"/>
 </div>
 
 <br/>
@@ -26,7 +26,7 @@
 ## How I think
 
 <div align="center">
-<img src="assets/chess.svg" alt="What chess taught me about engineering" width="86%"/>
+<img src="chess.svg" alt="What chess taught me about engineering" width="86%"/>
 </div>
 
 <br/>
@@ -48,5 +48,5 @@
 <br/>
 
 <div align="center">
-<img src="assets/footer.svg" alt="Learn it. Build it. Share it." width="100%"/>
+<img src="footer.svg" alt="Learn it. Build it. Share it." width="100%"/>
 </div>
