@@ -4,6 +4,8 @@
 <br/><br/>
 <a href="https://www.linkedin.com/in/aissa-dahmani-the-genius/"><img src="https://img.shields.io/badge/LinkedIn-connect-0d0d14?style=for-the-badge&logo=linkedin&logoColor=f5b942" alt="LinkedIn"/></a>
 <a href="https://instagram.com/techwithaissa"><img src="https://img.shields.io/badge/Instagram-@techwithaissa-0d0d14?style=for-the-badge&logo=instagram&logoColor=f5b942" alt="Instagram"/></a>
+
+<a href="https://aissa-dahmani.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-aissa--dahmani.vercel.app-0d0d14?style=for-the-badge&logo=vercel&logoColor=f5b942" alt="Portfolio"/></a>
 <br/><br/>
 <img src="terminal.svg" alt="terminal intro" width="86%"/>
 
